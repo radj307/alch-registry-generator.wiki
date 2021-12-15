@@ -38,4 +38,4 @@ There are 2 ways to accomplish this without using a mod manager:
 | Option | Description |
 |:------:|:------------|
 | `-n`  `--no-pause` | Allows the program to exit without prompting the user for input. |
-| `-w`  `--use-overwrite` | Outputs to Mod Organizer 2's overwrites directory. |
+| `-w`  `--use-overwrite` | Outputs to Mod Organizer 2's overwrite directory. |
