@@ -2,15 +2,16 @@
 ## With a Mod Manager
 _The process for Vortex is probably similar, but I've never used it so I don't know._
 1. Extract the latest release to a directory of your choice.
-2. Add `alch-registry-builder.exe` as an external executable.  
+2. Add `alch-registry-builder.exe` as an external executable. The following table explains what each field does:  
 
   | Field | Description |  
   |:-----:|:------------|  
   | Title | Your choice, this is the name that appears in the executable list. |  
   | Binary | The path to `alch-registry-builder.exe` |  
   | Start In | Your desired output directory. |  
-  | Arguments | You can specify arguments to launch the program with here. See [here](https://github.com/radj307/caco-alch-registry-builder/wiki/_new#commandline-options) for a list of valid arguments. |
+  | Arguments | Space-separated list of arguments. See [here](https://github.com/radj307/caco-alch-registry-builder/wiki/_new#commandline-options) for a list of valid arguments. |
 
+  Here is an example:  
   ![](https://i.imgur.com/xj0Ty4Z.png)  
 
 
@@ -39,3 +40,4 @@ There are 2 ways to accomplish this without using a mod manager:
 | Option | Description |
 |:------:|:------------|
 | `-n`  `--no-pause` | Allows the program to exit without prompting the user for input. |
+| `-o <name>`  `--output <name>` | Specify the name of the output file. |
