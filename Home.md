@@ -2,12 +2,12 @@
 ## With a Mod Manager
 _The process for Vortex is probably similar, but I've never used it so I don't know._
 1. Extract the latest release to a directory of your choice.
-2. Add `alch-registry-builder.exe` as an external executable. The following table explains what each field does:  
+2. Add `alch-registry-generator.exe` as an external executable. The following table explains what each field does:  
 
   | Field | Description |  
   |:-----:|:------------|  
   | Title | Your choice, this is the name that appears in the executable list. |  
-  | Binary | The path to `alch-registry-builder.exe` |  
+  | Binary | The path to `alch-registry-generator.exe` |  
   | Start In | Your desired output directory. |  
   | Arguments | Space-separated list of arguments. See [here](https://github.com/radj307/caco-alch-registry-builder/wiki/_new#commandline-options) for a list of valid arguments. |
 
@@ -21,7 +21,7 @@ _The process for Vortex is probably similar, but I've never used it so I don't k
 _Note: This method will only include manually-installed mods, if you use a mod manager, see [above](https://github.com/radj307/caco-alch-registry-builder/wiki/_new#with-a-mod-manager)._
 
 1. Extract the latest release to a directory of your choice.
-2. Run `alch-registry-builder.exe` by opening a terminal in the same directory, or by double-clicking it.
+2. Run `alch-registry-generator.exe` by opening a terminal in the same directory, or by double-clicking it.
 
 ### Specifying the Output Directory
 There are 2 ways to accomplish this without using a mod manager:
@@ -32,7 +32,7 @@ There are 2 ways to accomplish this without using a mod manager:
 3. Call the program by using its absolute path.
 
 #### Using a Shortcut
-1. R+Click on `alch-registry-builder.exe` and select ___Create Shortcut___.  
+1. R+Click on `alch-registry-generator.exe` and select ___Create Shortcut___.  
 2. R+Click on the shortcut, select ___Properties___.  
 3. Put your desired output directory in the box next to ___Start In___.
 
