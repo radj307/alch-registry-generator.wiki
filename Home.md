@@ -11,7 +11,7 @@ _The process for Vortex is probably similar, but I've never used it so I don't k
   | Start In | Your desired output directory. |  
   | Arguments | Space-separated list of arguments. See [here](https://github.com/radj307/caco-alch-registry-builder/wiki/_new#commandline-options) for a list of valid arguments. |
 
-  Here is an example:  
+  Here is an example: _(Note: Executable name is `alch-registry-generator.exe` as of v2.0.1)_  
   ![](https://i.imgur.com/xj0Ty4Z.png)  
 
 
